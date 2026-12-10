@@ -4,7 +4,7 @@ Local, privacy-first meeting recorder and transcriber for macOS (Apple Silicon).
 
 ## Quick Download & Install (`.dmg`)
 
-1. Download **`MeetingTranscriber.dmg`** from the [Latest Release](../../releases/latest).
+1. **[Download MeetingTranscriber.dmg (Latest Release)](https://github.com/moujiandao/meeting-transcriber/releases/latest/download/MeetingTranscriber.dmg)** *(direct download; or browse all versions on the [Releases page](https://github.com/moujiandao/meeting-transcriber/releases))*.
 2. Open `MeetingTranscriber.dmg` and drag **Meeting Transcriber.app** into your **Applications** folder.
 3. Launch **Meeting Transcriber**, open **Settings > Models**, and download at least one local transcription model (recommended: **Parakeet Unified EN 0.6B**).
 4. Click **Start Recording** (or press `⌃⌥R`) and allow **Microphone** and **System Audio Recording** when macOS prompts you.
