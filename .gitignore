@@ -1,0 +1,21 @@
+# SwiftPM & build artifacts
+.build/
+.swiftpm/
+build/
+dist/
+*.dmg
+*.app
+
+# macOS
+.DS_Store
+
+# Editor / IDE
+.vscode/
+.idea/
+*.xcodeproj/
+*.xcworkspace/
+
+# Local runtime / test scratch
+tmp/
+*.wav
+*.log
